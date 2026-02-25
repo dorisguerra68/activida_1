@@ -1,0 +1,121 @@
+body{
+  padding: 25px;
+   background-color:rgb(255, 252, 252);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: #8EE53F; /* Verde manzana */
+  display: flex;
+  justify-content: space-between; /* Separa el título de los enlaces */
+  align-items: center; /* Centra verticalmente el contenido */
+  padding: 15px 20px;
+  min-height: 80px;
+}
+
+.navbar h1{
+  color:#405f0d;
+  margin: 0;
+}
+
+/* 2. Quitar puntos y márgenes a la lista */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  /*flex-direction: column;*/
+  align-items: flex-end;
+}
+
+/*alineación horizontal*/
+.navbar li{
+  display:flex;
+  justify-content: flex-end;
+
+}
+/* Estilo de los enlaces*/
+.navbar li a {
+display: block;
+color: #405f0d;;
+text-align: center;
+padding: 12px 10px;
+text-decoration: solid;
+font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+section{
+  background-color:#988ADE;
+  
+}
+/*quitar los puntos a las listas desordenadas*/
+.card ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+}
+/* Contenedor principal */
+.box {
+  display: flex;       /* Alinea los hijos en horizontal */
+  flex-wrap: wrap;     /* Si no caben, saltan a la siguiente línea */
+  gap:90px;           /* Espacio de separación entre cartas */
+  justify-content: center; /* Centra las cartas en la pantalla */
+  padding: 50px;
+}
+/* Estilo de la carta */
+.card {
+  border:8px solid #dff8ea;
+  border-radius: 15px;
+  padding: 20px 20px 20px 30px ;
+ 
+  width: 300px;        /* Ancho fijo para cada carta */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.card li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+.card-1{
+ 
+  background-color: aquamarine;
+  border-color: rgb(12, 145, 89)  ;
+
+}
+.card-2{
+   background-color: rgba(204, 107, 226, 0.927);
+  border-color: rgb(112, 12, 145)  
+}
+img{
+  margin-bottom: 4px;
+  display: inline;
+  border-radius: 15px;
+  align-items: center;
+}
+.img-debby{
+  width: 100px;px;
+}
+
+footer{
+  height: 100px;
+  background-color: orange;
+  color:rgb(77, 60, 8);
+
+/* Centrado total con Flexbox */
+  display: flex;             
+  justify-content: center;   /* Centra horizontalmente */
+  align-items: center;       /* Centra verticalmente */
+}
+
+footer h4 {
+  margin: 0;                 /* Elimina márgenes por defecto del h4 */
+  text-align: center;
+}
+hr{
+  height: 5px;
+  border-color: antiquewhite;
+  background-color: antiquewhite;
+  padding: 2px;
+}
